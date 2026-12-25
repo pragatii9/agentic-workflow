@@ -8,3 +8,4 @@ cryptography
 itsdangerous
 pywebpush
 pytest
+tzdata
